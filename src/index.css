@@ -1,0 +1,20 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f4f6f9;
+  color: #222;
+  font-family: Arial, sans-serif;
+  min-width: 320px;
+}
+
+h1, h2, h3, p {
+  margin-top: 0;
+}
+
+button, input, select {
+  font-family: inherit;
+}
